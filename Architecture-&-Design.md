@@ -7,9 +7,9 @@ Presentation Layer
 
 **Tools:**
 
->  React: For building interactive user interfaces.
->  HTML/CSS: For structuring and styling the web pages.
->  JavaScript: For handling user interactions and dynamic content.
+* React: For building interactive user interfaces.
+* HTML/CSS: For structuring and styling the web pages.
+* JavaScript: For handling user interactions and dynamic content.
 
 **Responsibilities:**
 Displaying data to users (e.g., event lists, user profiles).   
