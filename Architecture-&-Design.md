@@ -6,8 +6,11 @@ Presentation Layer
 **Description:** This layer is responsible for the user interface and user interaction. It presents information to the user and captures user input.
 
 **Tools:**
+
  -React: For building interactive user interfaces.
+
  -HTML/CSS: For structuring and styling the web pages.
+
  -JavaScript: For handling user interactions and dynamic content.
 
 **Responsibilities:**
