@@ -2,7 +2,7 @@
 ## **1. System Overview**
 The "Golden Generation" platform aims to connect retirees with various services, events, and volunteer opportunities. It enables retirees to register, log in, request services, apply to volunteer, send messages, participate in events, and receive notifications. The system also provides administrative functionalities for managing retirees, events, services, and analyze system data.  
 ## **2. System Components**
-Presentation Layer
+### Presentation Layer
 **Description:** This layer is responsible for the user interface and user interaction. It presents information to the user and captures user input.
 
 **Tools:**
@@ -12,9 +12,34 @@ Presentation Layer
 * JavaScript: For handling user interactions and dynamic content.
 
 **Responsibilities:**
-Displaying data to users (e.g., event lists, user profiles).   
-Collecting user input (e.g., registration forms, service requests).   
-Validating user input (basic client-side validation).   
-Communicating with the backend layer (API calls).
+* Displaying data to users (e.g., event lists, user profiles).   
+* Collecting user input (e.g., registration forms, service requests).   
+* Validating user input (basic client-side validation).   
+* Communicating with the backend layer (API calls).
 
 **Examples:** login page, signup page, user/admin profile.
+
+### Business Logic Layer
+**Description:** This layer handles the application's core logic, data processing, and business rules.
+
+**Tools:**
+
+* Node.js : A JavaScript runtime and framework for building server-side applications.
+
+**Responsibilities:**
+* User authentication and authorization.   
+* Data validation and processing.   
+* Implementing use case logic (e.g., registering users, matching services, managing events).   
+* Database interaction.
+* API endpoint management.
+
+### Data Layer
+**Description:** This layer is responsible for data storage and retrieval.
+**Tools:**
+* Firebase Cloud Firestore: A scalable NoSQL cloud database provided by Firebase, used to store and sync data in real time across clients. It supports structured collections and documents, and integrates seamlessly with Firebase Authentication and Cloud Functions.
+* Firebase Storage: Used for storing user-generated content like profile pictures and documents, with secure upload/download capabilities.
+
+**Responsibilities:**
+* Storing user data, event details, service information, etc.   
+* Data retrieval for the backend layer.   
+* Ensuring data integrity and consistency.
