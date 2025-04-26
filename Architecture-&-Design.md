@@ -2,7 +2,7 @@
 ## **1. System Overview**
 The "Golden Generation" platform aims to connect retirees with various services, events, and volunteer opportunities. It enables retirees to register, log in, request services, apply to volunteer, send messages, participate in events, and receive notifications. The system also provides administrative functionalities for managing retirees, events, services, and analyze system data.  
 ## **2. System Components**
-### Presentation Layer
+### • Presentation Layer
 **Description:** This layer is responsible for the user interface and user interaction. It presents information to the user and captures user input.
 
 **Tools:**
@@ -24,7 +24,7 @@ The "Golden Generation" platform aims to connect retirees with various services,
 <img width="550" alt="Screenshot 2025-04-27 at 1 28 15" src="https://github.com/user-attachments/assets/b976cc34-3729-4468-b044-993b50fa1c62" />
 
 
-### Business Logic Layer
+### • Business Logic Layer
 **Description:** This layer handles the application's core logic, data processing, and business rules.
 
 **Tools:**
@@ -38,7 +38,7 @@ The "Golden Generation" platform aims to connect retirees with various services,
 * Database interaction.
 * API endpoint management.
 
-### Data Layer
+### • Data Layer
 **Description:** This layer is responsible for data storage and retrieval.
 **Tools:**
 * Firebase Cloud Firestore: A scalable NoSQL cloud database provided by Firebase, used to store and sync data in real time across clients. It supports structured collections and documents, and integrates seamlessly with Firebase Authentication and Cloud Functions.
