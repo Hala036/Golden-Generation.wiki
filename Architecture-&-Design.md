@@ -19,9 +19,9 @@ The "Golden Generation" platform aims to connect retirees with various services,
 
 **Examples:** login page, signup page, user/admin profile.
 
-![image](https://github.com/user-attachments/assets/7a4436f3-a6a6-4340-9a09-eba3a9d1b87e)
-![image](https://github.com/user-attachments/assets/90eafb36-d4c9-4838-a36b-ad5d4a7ae9cd)
-<img width="1440" alt="Screenshot 2025-04-27 at 1 28 15" src="https://github.com/user-attachments/assets/eece85df-3cd3-4f92-b140-6b2c5f0c07af" />
+![image](https://github.com/user-attachments/assets/7818e4d1-06f9-4bf0-affa-500b2a1ef05a)![image](https://github.com/user-attachments/assets/90eafb36-d4c9-4838-a36b-ad5d4a7ae9cd)
+![image](https://github.com/user-attachments/assets/6c95cc82-6516-4d55-bcfc-25160755622a)
+<img width="294" alt="image" src="https://github.com/user-attachments/assets/4c27f0ca-9012-4d4c-abe7-f478ecc60399" />
 
 
 ### Business Logic Layer
