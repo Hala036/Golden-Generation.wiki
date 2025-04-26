@@ -19,6 +19,11 @@ The "Golden Generation" platform aims to connect retirees with various services,
 
 **Examples:** login page, signup page, user/admin profile.
 
+![image](https://github.com/user-attachments/assets/7a4436f3-a6a6-4340-9a09-eba3a9d1b87e)
+![image](https://github.com/user-attachments/assets/90eafb36-d4c9-4838-a36b-ad5d4a7ae9cd)
+<img width="1440" alt="Screenshot 2025-04-27 at 1 28 15" src="https://github.com/user-attachments/assets/eece85df-3cd3-4f92-b140-6b2c5f0c07af" />
+
+
 ### Business Logic Layer
 **Description:** This layer handles the application's core logic, data processing, and business rules.
 
