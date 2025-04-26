@@ -1,7 +1,7 @@
 # **Architecture**
-**## 1. System Overview**
+## **1. System Overview**
 The "Golden Generation" platform aims to connect retirees with various services, events, and volunteer opportunities. It enables retirees to register, log in, request services, apply to volunteer, send messages, participate in events, and receive notifications. The system also provides administrative functionalities for managing retirees, events, services, and analyze system data.  
-**## 2. System Components**
+## **2. System Components**
 Presentation Layer
 **Description:** This layer is responsible for the user interface and user interaction. It presents information to the user and captures user input.
 **Tools:**
