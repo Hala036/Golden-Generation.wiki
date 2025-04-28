@@ -49,7 +49,7 @@ The "Golden Generation" platform aims to connect retirees with various services,
 * Data retrieval for the backend layer.   
 * Ensuring data integrity and consistency.
 
-![image](https://github.com/user-attachments/assets/fabf81cf-cd91-4a1e-88a0-53df867bfc33)
+![image](https://github.com/user-attachments/assets/9a6521b7-9e88-4984-aab9-8a775b64c563)
 
 
 
