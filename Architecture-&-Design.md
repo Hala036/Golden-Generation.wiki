@@ -55,4 +55,4 @@ The "Golden Generation" platform aims to connect retirees with various services,
 
 
 # **design**
-![NoSQL database design](https://github.com/user-attachments/assets/2674d606-3082-4523-9cb9-da05ee3975ad)
+![NoSQL database design](https://github.com/user-attachments/assets/ecaed8a0-b2a3-40e4-b9bd-0f3f13dfffa8)
