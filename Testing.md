@@ -16,7 +16,7 @@ To define and execute 10+ software test cases (excluding login) to improve confi
 ## 10 Test Cases
 | # | Test ID | Test Description | Pre Conditions | Steps | Expected Results | Actual Results | Pass/ Fail
 |---|---------|------------------|----------------|-------|------------------|----------------|------------|
-| 1 |  |
+| 1 | k |
 | 2 |  |
 | 3 |  |
 | 4 |  |
