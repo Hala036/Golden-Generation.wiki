@@ -235,6 +235,17 @@ Golden Generation is a web-based time banking platform designed to strengthen co
 ### Permission Management
 
 #### 4.9 User Role Hierarchy and Permissions
+| Feature | Retiree | Admin | Super Admin |
+|---------|---------|-------|-------------|
+| Profile Management | ✅ View & Edit Own | ✅ View All in Settlement | ✅ View All System-wide |
+| Event Participation | ✅ Join Events | ✅ Create/Edit Events | ✅ Create/Edit All Events |
+| Event Creation | ❌ | ✅ Settlement Events | ✅ All Events |
+| Volunteer Registration | ✅ Register as Volunteer | ✅ Assign Volunteers | ✅ Assign All Volunteers |
+| Service Requests | ✅ Submit Requests | ✅ Manage Settlement Requests | ✅ Manage All Requests |
+| User Management | ❌ | ✅ View Settlement Users | ✅ Manage All Users |
+| Settlement Management | ❌ | ❌ | ✅ Add/Remove Settlements |
+| Analytics | ❌ | ✅ Settlement Analytics | ✅ System-wide Analytics |
+| System Settings | ❌ | ❌ | ✅ Configure Platform |
 
 **Super Admin Permissions:**
 - Full system access across all settlements
