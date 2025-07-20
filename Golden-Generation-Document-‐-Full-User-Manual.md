@@ -1,6 +1,6 @@
 # Software Documentation: Golden Generation Time Banking Platform
 
-**Link to wiki/code:** https://github.com/Hala036/Golden-Generation.wiki.git
+**Link to wiki/code:** https://github.com/Hala036/Golden-Generation/wiki
 
 **External link to the site:** https://golden-generation.vercel.app
 
