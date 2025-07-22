@@ -538,8 +538,8 @@ As an admin, you manage your settlement’s community activities. Your dashboard
     - **Image:** Upload a JPG, PNG, GIF, or WebP image (up to 5MB)
 3. Click **“Create Event”** to publish.
 
-<img width="2880" height="1534" alt="image" src="https://github.com/user-attachments/assets/a685e9b8-ea9a-4df1-b45e-35e65fd673be" />
-
+<img width="435" height="232" alt="image" src="https://github.com/user-attachments/assets/a77baf88-75bc-432a-b5ae-a58e72b76ced" />
+<img width="435" height="233" alt="image" src="https://github.com/user-attachments/assets/d1006506-2fb7-4a5b-af1d-c616d5e8bf7c" />
 
 ### Advanced Event Settings
 
