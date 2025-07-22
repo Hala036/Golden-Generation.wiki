@@ -520,7 +520,7 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 - **Analytics:** View settlement activity reports and key metrics.
 - **Settings:** Manage your account
 
-\[INSERT SCREENSHOT: Admin dashboard overview\]
+
 
 ## Creating Events
 
@@ -538,7 +538,8 @@ As an admin, you manage your settlement’s community activities. Your dashboard
     - **Image:** Upload a JPG, PNG, GIF, or WebP image (up to 5MB)
 3. Click **“Create Event”** to publish.
 
-\[INSERT SCREENSHOT: Event creation form\]
+<img width="2880" height="1534" alt="image" src="https://github.com/user-attachments/assets/a685e9b8-ea9a-4df1-b45e-35e65fd673be" />
+
 
 ### Advanced Event Settings
 
