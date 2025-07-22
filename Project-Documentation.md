@@ -108,7 +108,7 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 2. Navigate to the Golden Generation website
 3. Click the **“Sign Up”** button
 
-\[INSERT SCREENSHOT: Login page with Sign Up button highlighted\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/c23a3311-89df-40bb-999f-635e9fcc3e08" />
 
 #### 🔶 **Important:** Registration is open to users aged **50 and above** only
 
@@ -118,7 +118,7 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 2. If your settlement is not listed, contact your community administrator
 3. Click **“Continue”**
 
-\[INSERT SCREENSHOT: Settlement selection screen\]
+<img width="336" height="360" alt="image" src="https://github.com/user-attachments/assets/74c25e1f-85de-4772-aace-e4836b805d97" />
 
 #### Step 3: Create Your Credentials
 
@@ -190,14 +190,11 @@ Your dashboard is your central hub for all community activities. It includes:
 
 <img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/2c6d8eb1-3c67-4345-8400-c3af3777730a" />
 
-
 \- **Volunteers**: Opportunities to help others
 
 <img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/8b623854-cfd5-4320-9e6b-6a9028c18d92" />
 
-
 <img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/790b096a-f0cc-4118-9792-a787771ce92d" />
-
 
 \- **Calendar**: View all your joined/created events
 
@@ -207,9 +204,15 @@ Your dashboard is your central hub for all community activities. It includes:
 
 \- **Messages**: Community communications and private messages
 
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/9f9d88b8-5b40-4a4c-b851-a2bd6b1a34e9" />
+
 \- **Settings**: Manage your account
 
-\- Support : Asking for help from your admin
+<img width="456" height="175" alt="image" src="https://github.com/user-attachments/assets/bc273c64-204a-4b92-847f-3eb437a569bf" />
+
+\- **Support** : Asking for help from your admin
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/d56d1636-6fda-4c52-a9bd-94342f96f56f" />
 
 ### Managing Your Profile
 
@@ -374,7 +377,7 @@ Only retirees from your settlement who have at least one of the selected **inter
     - **Location**: Where the help is needed
 4. Click **“Submit Request”**.
 
-\[INSERT SCREENSHOT: Service request form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/43057216-3dac-4417-a0dc-5ce5866ab73a" />
 
 #### Tracking Your Requests
 
@@ -394,7 +397,7 @@ Only retirees from your settlement who have at least one of the selected **inter
 3. Add your availability schedule.
 4. Click **“Save Volunteer Profile”**.
 
-\[INSERT SCREENSHOT: Volunteer registration form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/b5429cfd-afdf-4f2b-8626-2d7bc82cd6aa" />
 
 #### Responding to Service Requests
 
@@ -422,7 +425,7 @@ Only retirees from your settlement who have at least one of the selected **inter
 - You’ll see a notification badge on the Messages icon.
 - Click on a message to approve/decline, read, and reply.
 
-\[INSERT SCREENSHOT: Messages interface\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/9f9d88b8-5b40-4a4c-b851-a2bd6b1a34e9" />
 
 ### Using Accessibility Tools
 
@@ -714,7 +717,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
 - You’ll see a notification badge on the Messages icon.
 - Click on a message to read and reply.
 
-<img width="2836" height="1594" alt="image" src="https://github.com/user-attachments/assets/9f9d88b8-5b40-4a4c-b851-a2bd6b1a34e9" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/9f9d88b8-5b40-4a4c-b851-a2bd6b1a34e9" />
 
 ## Using Accessibility Tools
 
@@ -747,7 +750,7 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - **System-Wide Settings:** Configure platform-wide options and security.
 - **Global Analytics:** View statistics and reports for all users, managers, and communities.
 
-\[INSERT SCREENSHOT: Super admin dashboard overview\]
+<img width="468" height="219" alt="image" src="https://github.com/user-attachments/assets/541dd0e1-9702-464e-95f1-0d5e59cc1b38" />
 
 ### 1\. Managing Settlements (Communities)
 
