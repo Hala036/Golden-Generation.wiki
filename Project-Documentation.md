@@ -83,6 +83,11 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 3. Scroll down and tap **“Add to Home Screen.”**
 4. Tap **Add** in the top-right corner.  
     The app will now appear on your home screen like any other app.
+<img width="132" height="287" alt="image" src="https://github.com/user-attachments/assets/50937454-4642-4577-8625-047b3ea248a6" />
+<img width="131" height="285" alt="image" src="https://github.com/user-attachments/assets/2a93e43e-f5e9-4630-b282-05919fac16b3" />
+<img width="131" height="285" alt="image" src="https://github.com/user-attachments/assets/9cf7eff3-67d6-4f5f-98b6-f71bc6499acd" />
+<img width="106" height="115" alt="image" src="https://github.com/user-attachments/assets/f2d931e1-8fbf-4934-aebe-01fb38b8425e" />
+
 
 #### 🤖 Android
 
@@ -175,13 +180,30 @@ Your dashboard is your central hub for all community activities. It includes:
 
 \- **Upcoming Events**: Events you can join
 
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/aceb14ff-540c-444f-bcab-5d2267030851" />
+
 \- **Retiree Search & Filter**: Search for another retiree in your settlement by interests and jobs.
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/32397bcb-7201-4cdb-86cb-5a041a0391e6" />
 
 \- **Service Requests**: Help you need or can provide
 
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/2c6d8eb1-3c67-4345-8400-c3af3777730a" />
+
+
 \- **Volunteers**: Opportunities to help others
 
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/8b623854-cfd5-4320-9e6b-6a9028c18d92" />
+
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/790b096a-f0cc-4118-9792-a787771ce92d" />
+
+
 \- **Calendar**: View all your joined/created events
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/88ed27fb-7a4d-4118-be95-f819382975fe" />
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/a8919894-26fb-497b-be23-0272429e0094" />
 
 \- **Messages**: Community communications and private messages
 
