@@ -646,7 +646,8 @@ This algorithm connects volunteer requests to registered users, by comparing com
     - **Service Requests:** Types and completion rates
     - **Time Credits:** Total earned and spent
 
-\[INSERT SCREENSHOT: Analytics dashboard\]
+<img width="468" height="203" alt="image" src="https://github.com/user-attachments/assets/a9ca6db5-3f6c-4376-9b19-c21d8bb4234f" />
+<img width="468" height="219" alt="image" src="https://github.com/user-attachments/assets/a71b8539-3cb1-4827-9cc8-4ced1e83c64f" />
 
 ## Filtering and Searching
 
@@ -679,7 +680,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
 3. Add your availability schedule.
 4. Click **“Save Volunteer Profile.”**
 
-\[INSERT SCREENSHOT: Volunteer registration form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/2f700373-8e5d-4946-b9c9-f6874f02b42a" />
 
 ### Responding to Service Requests
 
@@ -705,7 +706,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
 - You’ll see a notification badge on the Messages icon.
 - Click on a message to read and reply.
 
-\[INSERT SCREENSHOT: Messages interface\]
+<img width="2836" height="1594" alt="image" src="https://github.com/user-attachments/assets/9f9d88b8-5b40-4a4c-b851-a2bd6b1a34e9" />
 
 ## Using Accessibility Tools
 
