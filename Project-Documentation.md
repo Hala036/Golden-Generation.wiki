@@ -577,6 +577,14 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 3. Check if it meets community guidelines.
 4. Click **“Approve”** or **“Reject.”**
 
+### Category Management
+
+- **Add Category:** Go to the category management screen, click “Add Category,” enter the name and translations, and select a color.
+- **Edit Category:** Click “Edit” next to a category, change the name or color, and click “Save.”
+- **Delete Category:** Click “Delete” and confirm (ensure no items are associated before deleting).
+- **Color Coding:** Each category has a color for easy identification.
+- **Multilingual:** Categories support Hebrew (required)and English (required.
+
 ## Managing Users
 
 ### Viewing User Profiles
