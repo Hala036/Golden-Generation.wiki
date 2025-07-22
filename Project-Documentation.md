@@ -332,14 +332,13 @@ All categories are available in Hebrew and English .
 
 1. Use the **filter options** at the top of the screen:
     - **Interests** (multi-select)
-    - **Hobbies** (multi-select)
     - **Job Titles** (multi-select)
 2. You can filter by one or more fields.
 3. The list updates **automatically in real-time** based on your selections.
 
 **Filtering Logic**
 
-- If you **select only hobbies**, the app will show retirees with **any matching hobby**, regardless of interests or job titles.
+
 - If you select **interests or job titles** as well, only retirees who match **all selected filters** will be shown.
 
 **Example**
@@ -350,7 +349,7 @@ If you choose:
 - Hobbies: “Chess”
 - Job Title: “Teacher”
 
-Only retirees from your settlement who have at least one of the selected **interests**, one of the selected **hobbies**, **and** the job title “Teacher” will appear.
+Only retirees from your settlement who have at least one of the selected **interests**, **and** the job title “Teacher” will appear.
 
 ### Support
 
