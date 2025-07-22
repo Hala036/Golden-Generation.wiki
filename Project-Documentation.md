@@ -580,13 +580,15 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 3. Check if it meets community guidelines.
 4. Click **“Approve”** or **“Reject.”**
 
-### Category Management
+## Category Management
 
 - **Add Category:** Go to the category management screen, click “Add Category,” enter the name and translations, and select a color.
 - **Edit Category:** Click “Edit” next to a category, change the name or color, and click “Save.”
 - **Delete Category:** Click “Delete” and confirm (ensure no items are associated before deleting).
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
+![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/6786919d-88e5-4051-8eeb-314c43863a09)
+
 
 ## Managing Users
 
@@ -597,6 +599,8 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 3. Click on a user to view their profile.
 4. Use filters to search by any sign-up field (e.g., age, interests, skills).
 5. Click **“Save Filter”** to reuse it later (see **“Load Filters”** list).
+![WhatsApp Image 2025-07-23 at 01 20 42_c398184b](https://github.com/user-attachments/assets/7cb3142c-4242-4f7b-ad35-288f0d3fada9)
+
 
 ### User Communication
 
@@ -829,6 +833,8 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - **Delete Category:** Click “Delete” and confirm (ensure no items are associated before deleting).
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
+![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/8f117a5c-15f3-4e56-a9d8-958e603379fa)
+
 
 ### 7\. Additional Features and Limitations
 
