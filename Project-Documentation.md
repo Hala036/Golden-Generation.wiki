@@ -446,6 +446,10 @@ Only retirees from your settlement who have at least one of the selected **inter
     - **English**
     - **עברית (Hebrew)**
 
+<img width="2868" height="1542" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
+
+
+
 ### ****Notifications****
 
 The Golden Generation platform uses notifications to keep you informed about important updates and activities.  
@@ -667,7 +671,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
 4. Export the results of the matches.
 5. Send a personalized invitation to each user that matches a specific request.
 
-<img width="2876" height="1632" alt="image" src="https://github.com/user-attachments/assets/6ef996cc-bfb4-4297-ac19-2eda4a17d70e" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/6ef996cc-bfb4-4297-ac19-2eda4a17d70e" />
 
 
 ## Analytics and Reporting
@@ -715,9 +719,9 @@ This algorithm connects volunteer requests to registered users, by comparing com
 3. Add your availability schedule.
 4. Click **“Save Volunteer Profile.”**
 
-<img width="2864" height="1518" alt="image" src="https://github.com/user-attachments/assets/71fc746e-312d-4194-ab7e-8748e553b28d" />
-<img width="1489" height="1543" alt="image" src="https://github.com/user-attachments/assets/827486cb-60ff-4608-a746-cb00d1442677" />
-<img width="1976" height="1373" alt="image" src="https://github.com/user-attachments/assets/774ccd66-6a41-4fa2-8bc2-454d3cf40beb" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/71fc746e-312d-4194-ab7e-8748e553b28d" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/827486cb-60ff-4608-a746-cb00d1442677" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/774ccd66-6a41-4fa2-8bc2-454d3cf40beb" />
 
 
 
@@ -766,7 +770,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
     - **English**
     - **עברית (Hebrew)**
 
-<img width="2868" height="1542" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
 
 
 ## Super Admin Guide
@@ -822,6 +826,9 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - Filter by status (available/unavailable).
 - View detailed information for each community.
 
+<img width="468" height="270" alt="image" alt="image" src="https://github.com/user-attachments/assets/62bdff62-9a5c-498e-a975-c13c1b8d1b79" />
+
+
 ### 2\. Managing Managers (Admins)
 
 #### 2\. Managing Existing Managers
@@ -831,6 +838,9 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - **Edit:** Update manager details .
 - **Delete:** Remove a manager’s assignment (requires confirmation; does not fully delete the manager).
 - See assignment status and the number of seniors in each community.
+
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/5807944e-ea46-456b-84dd-23982b0dd561" />
+
 
 ### 3\. Advanced Visual Display
 
@@ -860,7 +870,8 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - **Delete Category:** Click “Delete” and confirm (ensure no items are associated before deleting).
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
-![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/8f117a5c-15f3-4e56-a9d8-958e603379fa)
+![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/6786919d-88e5-4051-8eeb-314c43863a09)
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/3e9a3c65-9dc5-4d67-b08c-6dc2f68d6c2b" />
 
 
 ### 7\. Additional Features and Limitations
@@ -897,6 +908,7 @@ As a Super Admin, you manage the entire platform across all settlements and comm
 - **Text Direction:** Text flows correctly for Hebrew
 - **Layout Adjustment:** Buttons and menus align properly
 - **Number Formatting:** Dates and times display correctly
+
 
 ### Mobile Accessibility
 
