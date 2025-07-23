@@ -563,14 +563,14 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 
 1. Go to **“Upcoming Events.”**
 2. Find the event you want to edit.
-3. Click **“Edit.”**
+3. Click **“More Info”** and then **“Edit.”**
 4. Make your changes.
 5. Click **“Save Changes.”**
 
 ### Deleting Events
 
 1. Find the event in your list.
-2. Click **“Delete Event.”**
+2. Click **“More Info”** and then **“Delete Event.”**
 3. Confirm the cancellation.
 
 ### Event Approval (for Retiree-Created Events)
@@ -580,6 +580,20 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 3. Check if it meets community guidelines.
 4. Click **“Approve”** or **“Reject.”**
 
+### Events filtering 
+
+1. Click **“My Events”** to see the events that you created
+2. Click **“Past Events”** to see the past events and you can delete them
+3. Click on **“All Settlments”** or **“All Category”** to filter by them
+
+### Navigate to Calender
+
+Click on thr Calender icon
+
+
+<img width="468" height="270" alt="image"src="https://github.com/user-attachments/assets/95f7ab28-c849-4537-90d3-46c2d2581c98" />
+
+
 ## Category Management
 
 - **Add Category:** Go to the category management screen, click “Add Category,” enter the name and translations, and select a color.
@@ -588,6 +602,7 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
 ![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/6786919d-88e5-4051-8eeb-314c43863a09)
+
 
 
 ## Managing Users
@@ -695,7 +710,7 @@ This algorithm connects volunteer requests to registered users, by comparing com
 3. Add your availability schedule.
 4. Click **“Save Volunteer Profile.”**
 
-<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/2f700373-8e5d-4946-b9c9-f6874f02b42a" />
+
 
 ### Responding to Service Requests
 
