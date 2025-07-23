@@ -127,7 +127,9 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 3. Create a strong password (minimum 8 characters with uppercase, lowercase, and number)
 4. Click **“Continue”**
 
-\[INSERT SCREENSHOT: Credentials form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/7f11ccca-9c79-4495-923c-deb77b22f837" />
+
+
 
 #### Step 4: Personal Information
 
@@ -137,7 +139,8 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 4. Indicate if you’re a new immigrant and provide arrival details
 5. Click **“Continue”**
 
-\[INSERT SCREENSHOT: Personal details form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/3667f21e-fef0-40e2-9425-120e3af9d924" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/6e0ff681-7194-40d0-93fb-388393a8ea67" />
 
 #### Step 5: Work Background
 
@@ -146,7 +149,8 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 3. Add any academic degrees or certifications
 4. Click **“Continue”**
 
-\[INSERT SCREENSHOT: Work background form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/a5d50198-03ae-41bd-99b3-13888ec14107" />
+<img width="468" height="270" alt="image" alt="image" src="https://github.com/user-attachments/assets/25ebc6e3-4f42-4d8e-aadb-36385fd1c893" />
 
 #### Step 6: Lifestyle & Interests
 
@@ -155,7 +159,8 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 3. Add any health conditions (optional)
 4. Click **“Continue”**
 
-\[INSERT SCREENSHOT: Lifestyle form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/487804fb-0e37-44cc-b6ff-57143191d7d3" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/e5ebc6e7-fc11-4a0f-ba10-177e0b115176" />
 
 #### Step 7: Veterans Community
 
@@ -163,7 +168,8 @@ Golden Generation is a Progressive Web App (PWA), which means you can install it
 2. Add any relevant community service experience
 3. Click **“Complete Registration”**
 
-\[INSERT SCREENSHOT: Veterans community form\]
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/483c3c7d-7180-4ef1-8888-ca88ca8fb7df" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/59a4d710-6a81-4511-81a1-f5b8ddb1da14" />
 
 ### Logging In
 
@@ -446,7 +452,7 @@ Only retirees from your settlement who have at least one of the selected **inter
     - **English**
     - **עברית (Hebrew)**
 
-<img width="2868" height="1542" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
 
 
 
@@ -606,7 +612,7 @@ Click on thr Calender icon
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
 ![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/6786919d-88e5-4051-8eeb-314c43863a09)
-<img width="1476" height="1189" alt="image" src="https://github.com/user-attachments/assets/3e9a3c65-9dc5-4d67-b08c-6dc2f68d6c2b" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/3e9a3c65-9dc5-4d67-b08c-6dc2f68d6c2b" />
 
 
 
