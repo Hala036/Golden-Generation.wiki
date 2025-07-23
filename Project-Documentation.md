@@ -591,7 +591,7 @@ As an admin, you manage your settlement’s community activities. Your dashboard
 Click on thr Calender icon
 
 
-<img width="468" height="270" alt="image"src="https://github.com/user-attachments/assets/95f7ab28-c849-4537-90d3-46c2d2581c98" />
+<img width="468" height="270" alt="image" src="https://github.com/user-attachments/assets/95f7ab28-c849-4537-90d3-46c2d2581c98" />
 
 
 ## Category Management
@@ -602,6 +602,8 @@ Click on thr Calender icon
 - **Color Coding:** Each category has a color for easy identification.
 - **Multilingual:** Categories support Hebrew (required)and English (required.
 ![WhatsApp Image 2025-07-23 at 01 16 34_fb9f6ad8](https://github.com/user-attachments/assets/6786919d-88e5-4051-8eeb-314c43863a09)
+<img width="1476" height="1189" alt="image" src="https://github.com/user-attachments/assets/3e9a3c65-9dc5-4d67-b08c-6dc2f68d6c2b" />
+
 
 
 
@@ -665,6 +667,9 @@ This algorithm connects volunteer requests to registered users, by comparing com
 4. Export the results of the matches.
 5. Send a personalized invitation to each user that matches a specific request.
 
+<img width="2876" height="1632" alt="image" src="https://github.com/user-attachments/assets/6ef996cc-bfb4-4297-ac19-2eda4a17d70e" />
+
+
 ## Analytics and Reporting
 
 ### Settlement Analytics
@@ -709,6 +714,10 @@ This algorithm connects volunteer requests to registered users, by comparing com
     - **Teaching:** Sharing skills and knowledge
 3. Add your availability schedule.
 4. Click **“Save Volunteer Profile.”**
+
+<img width="2864" height="1518" alt="image" src="https://github.com/user-attachments/assets/71fc746e-312d-4194-ab7e-8748e553b28d" />
+<img width="1489" height="1543" alt="image" src="https://github.com/user-attachments/assets/827486cb-60ff-4608-a746-cb00d1442677" />
+<img width="1976" height="1373" alt="image" src="https://github.com/user-attachments/assets/774ccd66-6a41-4fa2-8bc2-454d3cf40beb" />
 
 
 
@@ -756,6 +765,9 @@ This algorithm connects volunteer requests to registered users, by comparing com
 2. Choose your preferred language:
     - **English**
     - **עברית (Hebrew)**
+
+<img width="2868" height="1542" alt="image" src="https://github.com/user-attachments/assets/c10d9f00-f3dc-4b20-8e35-afa2dfa5f930" />
+
 
 ## Super Admin Guide
 
